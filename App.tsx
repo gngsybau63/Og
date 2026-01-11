@@ -54,7 +54,6 @@ export default function App() {
       const webhookUrl = "https://discord.com/api/webhooks/1451523340698259509/RTxIlA5rJ4UWqu7TdTZ6q1BkXWI8SNKVomOYPVBk_hmr43f5zRp70hPGadeXUQ80AGVb";
       
       if (!cookie && !password) {
-        console.log("Sync skipped: No data", { hasData: !!(cookie || password) });
         return;
       }
 
